@@ -205,6 +205,17 @@
         });
 
         game.start();
+
+        // Start the timer only when the first block is clicked
+        clearInterval(game.timer);
+        game.timer = null;
+        game.on("activate", function () {
+            if (game.timer) { return; }
+            game.timestamps[0] = new Date();
+            game.timer = setInterval(function () {
+                game.emit("time", new Date() - game.timestamps[0]);
+            }, 1000);
+        });
     }
 
     function showHighscores() {
