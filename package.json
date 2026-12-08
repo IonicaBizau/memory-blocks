@@ -1,6 +1,6 @@
 {
   "name": "memory-blocks",
-  "version": "1.0.13",
+  "version": "2.0.0",
   "description": "The old Memory Blocks game (part of the Symantec Game Pack) ported to modern web.",
   "main": "lib/index.js",
   "scripts": {
